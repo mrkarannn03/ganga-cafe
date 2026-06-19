@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<link rel="icon" type="image/png" sizes="32x32" href="../logo png/ganaga_view_cafe_logo_32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../logo png/ganaga_view_cafe_logo_16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../logo png/ganaga_view_cafe_logo_180.png">
+<meta name="theme-color" content="#FAF8F5">
+<title>Gallery | Ganga View Cafe Rishikesh</title>
+<meta name="description" content="View moments captured at Ganga View Cafe. Beautiful riverside views, aesthetic interiors, and fresh food by the Ganges in Rishikesh.">
+<meta name="keywords" content="Ganga View Cafe photos, Rishikesh cafe aesthetic, riverside cafe pictures, Laxman Jhula restaurant photos">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://gangaviewcafe.com/gallery.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a class="logo" href="../index.html">
+    <span class="logo-dot"></span>Ganga View Cafe
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html" class="nav-link" data-p="home">Home</a></li>
+    <li><a href="menu.html" class="nav-link" data-p="menu">Menu</a></li>
+    <li><a href="gallery.html" class="nav-link active" data-p="gallery">Gallery</a></li>
+    <li><a href="about.html" class="nav-link" data-p="about">About</a></li>
+    <li><a href="contact.html" class="nav-link nav-reserve" data-p="contact">Contact</a></li>
+  </ul>
+  <button class="burger" id="burger" onclick="toggleNav()" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<nav class="mobile-nav" id="mnav" aria-hidden="true">
+  <a href="../index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+  <div class="gal-banner">
+    <div class="sec-label">Gallery</div>
+    <h1 class="sec-h">Moments by the <em>Ganges</em></h1>
+    <p class="sec-p" style="margin-top:4px">Where every angle is a photograph — the sacred river, leaf-stencilled walls, and food made with love.</p>
+  </div>
+  <div class="gal-filter">
+    <button class="tab active" onclick="gFilter('all',this)">All</button>
+    <button class="tab" onclick="gFilter('views',this)">Views</button>
+    <button class="tab" onclick="gFilter('food',this)">Food</button>
+    <button class="tab" onclick="gFilter('cafe',this)">The Cafe</button>
+    <button class="tab" onclick="gFilter('briefings',this)">Important Briefings</button>
+  </div>
+  <div class="masonry" id="masonry">
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/ambience.webp" alt="Ganga View Cafe interior" loading="lazy"><div class="m-overlay"><span class="m-cap">Ganga View Cafe interior</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/beet_ginger_kombuch.webp" alt="Kombucha" loading="lazy"><div class="m-overlay"><span class="m-cap">Kombucha</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/coffee.webp" alt="Morning coffee ritual minimalist cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Morning Coffee</span></div></div>
+    <div class="m-item" data-cat="view" onclick="lb(this)"><img src="/images/aesthetic_wall_decoration.webp" alt="White Walls & Leaf Stencil" loading="lazy"><div class="m-overlay"><span class="m-cap">White Walls & Leaf Stencil</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/croissants.webp" alt="Croissants Ganga View Cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Croissants</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/night_crowd_cafe.webp" alt="Healthy breakfast food platter" loading="lazy"><div class="m-overlay"><span class="m-cap">Night Dinner</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/chef.webp" alt="Chef Ganga Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Himalayan Mornings</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/cakes_and_pasteries.webp" alt="Homemade cakes desserts Ganga View Cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Homemade Cakes</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/aesthetic_wall_art.webp" alt="Cafe interior Rishikesh warm lighting" loading="lazy"><div class="m-overlay"><span class="m-cap">Our Riverside Space</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/kombuch_drink.webp" alt="Fresh juices Ganga View Cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Cold-Press Juices</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/jhula_view_cafe_rishikesh.webp" alt="Himalayan Mornings view from cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Himalayan Mornings</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/expresso_coffee.webp" alt="Morning coffee ritual minimalist cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Expresso Coffee</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/view_point.webp" alt="riverside sitting space Rishikesh warm lighting" loading="lazy"><div class="m-overlay"><span class="m-cap">Our Sitting Space</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/green_pasta.webp" alt="Green Pasta Ganga View Cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Green Pasta</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/ganga_views.webp" alt="Himalayan Evening view from cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Himalayan Evenings</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/fried_rice.webp" alt="Fried Rice minimalist cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Fried Rice</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/guest_taking_meating.webp" alt="Guest enjoying working warm lighting" loading="lazy"><div class="m-overlay"><span class="m-cap">Guest Working</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/pasta.webp" alt="Cream Cheeze Pasta Ganga View Cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Cream Cheeze Pasta</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/kitchen_interior.webp" alt="Kitchen gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Kitchen Ganaga View Cafe</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/french_fries.webp" alt="French Fries minimalist cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">French Fries</span></div></div>
+    <div class="m-item" data-cat="briefings" onclick="lb(this)"><img src="/images/notice.webp" alt="Notice Ganga View Cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">No pets and wet clothes allowed</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/square_table.webp" alt=">Square table with beautiful ganges view" loading="lazy"><div class="m-overlay"><span class="m-cap">Square table with beautiful ganges view</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/sweets.webp" alt="Homemade sweets gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Homemade sweets</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/red_pasta.webp" alt="Red Pasta" loading="lazy"><div class="m-overlay"><span class="m-cap">Red Pasta</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/sitting_area.webp" alt="Wooden furniture cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Cafe wooden furniture</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/shiv_painting.webp" alt="Shiv portrait painting" loading="lazy"><div class="m-overlay"><span class="m-cap">Shiv portrait painting</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/veg_pizza.webp" alt="Pizza gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Pizza</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/chef_cooking_food.webp" alt="chef cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">Chef</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/cafe_reception_area.webp" alt="cafe reception area" loading="lazy"><div class="m-overlay"><span class="m-cap">Cafe reception area</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/cafe_interior.webp" alt=">Ganga view balcony" loading="lazy"><div class="m-overlay"><span class="m-cap">Ganga View cafe balcony</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/ganga_view.webp" alt="Balcony gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Balcony</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/coffe_mocha.webp" alt="coffee mocha" loading="lazy"><div class="m-overlay"><span class="m-cap">Coffee mocha</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/best_interior_in_rishikesh.webp" alt="coffee mocha" loading="lazy"><div class="m-overlay"><span class="m-cap">Coffee mocha</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/aesthetic_wall_decoration.webp" alt="aesthetic wall decoration" loading="lazy"><div class="m-overlay"><span class="m-cap">Coffee mocha</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/cafe_furniture.webp" alt="square table sitting" loading="lazy"><div class="m-overlay"><span class="m-cap">square table siting Cafe</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/aesthetic_wall_decoration.webp" alt=">Ganga view cafe Aesthetic Wall Design" loading="lazy"><div class="m-overlay"><span class="m-cap">Aesthetic Wall Design</span></div></div>
+    <div class="m-item" data-cat="food" onclick="lb(this)"><img src="/images/snack.webp" alt="Breakfast gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Snack</span></div></div>
+    <div class="m-item" data-cat="briefings" onclick="lb(this)"><img src="/images/smoking_area_available.webp" alt="Smoking Area gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Smoking Area</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/people_enjoying_ganga_view.webp" alt="People enjoynig ganga view from cafe" loading="lazy"><div class="m-overlay"><span class="m-cap">People enjoynig ganga view from cafe</span></div></div>
+    <div class="m-item" data-cat="views" onclick="lb(this)"><img src="/images/peson_eating_food.webp" alt=">Person enjoying food with ganga view" loading="lazy"><div class="m-overlay"><span class="m-cap">Person enjoying food with ganga view</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/menu_desk.webp" alt="Menu Desk gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Menu Desk</span></div></div>
+    <div class="m-item" data-cat="cafe" onclick="lb(this)"><img src="/images/aesthetic_wall_in_rishikesh.webp" alt="Interior Wall gangaview cafe Rishikesh" loading="lazy"><div class="m-overlay"><span class="m-cap">Cafe Interior Wall</span></div></div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div><span class="f-logo">Ganga<span>View</span> Cafe</span><p class="f-tagline">A whitewashed riverside sanctuary in the sacred city of Rishikesh — where the Ganges flows and every meal feels like a blessing.</p></div>
+    <div><div class="f-col-h">Navigate</div><ul class="f-links"><li><a href="../index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><div class="f-col-h">Popular</div><ul class="f-links"><li><a href="menu.html">Brick-Oven Pizza</a></li><li><a href="menu.html">Fettuccine Alfredo</a></li><li><a href="menu.html">Kombucha</a></li><li><a href="menu.html">Vegan Burger</a></li><li><a href="menu.html">Carrot Cake</a></li></ul></div>
+    <div><div class="f-col-h">Visit</div><div class="f-info">Near 13 Stories Temple<br>Laxman Jhula, Rishikesh<br>Uttarakhand 249302<br><br>Open Daily<br>10:00 AM – 10:00 PM<br><br>+91 92979 72929</div></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="f-copy">© 2026 Ganga View Cafe, Rishikesh.</span>
+    <div class="f-social">
+      <a class="soc" href="https://instagram.com/ganga_view_cafe" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+      <a class="soc" href="https://www.facebook.com/Gangaviewcaferishikesh" target="_blank" rel="noopener" aria-label="Facebook">fb</a>
+      <a class="soc" href="https://wa.me/919297972929" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lbx" onclick="closeLb()"><button class="lb-close" onclick="closeLb()" aria-label="Close">×</button><img id="lbImg" src="" alt=""></div>
+
+<a class="wa" href="https://wa.me/919297972929?text=Hi%2C+I+found+Ganga+View+Cafe+and+would+like+to+enquire." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="../scripts/script.js"></script>
+</body>
+</html>

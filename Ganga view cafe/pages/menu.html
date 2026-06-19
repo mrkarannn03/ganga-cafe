@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<link rel="icon" type="image/png" sizes="32x32" href="../logo png/ganaga_view_cafe_logo_32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../logo png/ganaga_view_cafe_logo_16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../logo png/ganaga_view_cafe_logo_180.png">
+<meta name="theme-color" content="#FAF8F5">
+<title>Menu | Ganga View Cafe Rishikesh</title>
+<meta name="description" content="Explore the multi-cuisine menu at Ganga View Cafe. Vegan options, brick-oven pizza, fresh pasta, healthy smoothie bowls, and desserts by the Ganges.">
+<meta name="keywords" content="Ganga View Cafe menu, cafe menu Rishikesh, vegan food Rishikesh, best pizza Rishikesh, breakfast cafe Laxman Jhula">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://gangaviewcafe.com/menu.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a class="logo" href="../index.html">
+    <span class="logo-dot"></span>Ganga View Cafe
+  </a>
+  <ul class="nav-links">
+    <li><a href="../index.html" class="nav-link" data-p="home">Home</a></li>
+    <li><a href="menu.html" class="nav-link active" data-p="menu">Menu</a></li>
+    <li><a href="gallery.html" class="nav-link" data-p="gallery">Gallery</a></li>
+    <li><a href="about.html" class="nav-link" data-p="about">About</a></li>
+    <li><a href="contact.html" class="nav-link nav-reserve" data-p="contact">Contact</a></li>
+  </ul>
+  <button class="burger" id="burger" onclick="toggleNav()" aria-label="Menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<nav class="mobile-nav" id="mnav" aria-hidden="true">
+  <a href="../index.html">Home</a>
+  <a href="menu.html">Menu</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main>
+  <div class="menu-banner">
+    <div class="sec-label">Ganga View Cafe · Rishikesh</div>
+    <h1 class="sec-h">Flavours from <em>around the world</em></h1>
+    <p class="menu-banner-sub">Multi-cuisine · Fresh daily · Extensive vegan & gluten-free options</p>
+  </div>
+
+  <div class="menu-tabs">
+    <button class="tab active" onclick="mFilter('all',this)">All</button>
+    <button class="tab" onclick="mFilter('breakfast',this)">Breakfast</button>
+    <button class="tab" onclick="mFilter('starters',this)">Starters</button>
+    <button class="tab" onclick="mFilter('mains',this)">Mains</button>
+    <button class="tab" onclick="mFilter('pizza',this)">Pizza</button>
+    <button class="tab" onclick="mFilter('pasta',this)">Pasta</button>
+    <button class="tab" onclick="mFilter('drinks',this)">Drinks</button>
+    <button class="tab" onclick="mFilter('desserts',this)">Desserts</button>
+  </div>
+
+  <div id="mc-breakfast" class="menu-cat" data-cat="breakfast">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">🌅</span>Breakfast</div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">GVC Breakfast Board</div><div class="mi-desc">Croissant sandwich (cheese, tomato, greens), 2 eggs your way, hash brown, stuffed tomato, sautéed veggies, granola with yogurt & fruits.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹500</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">English Breakfast</div><div class="mi-desc">2 eggs any style, baked beans, hash brown, sautéed mushroom, grilled tomato & toast with butter.</div></div><div class="mi-price">₹450</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Vegan Breakfast</div><div class="mi-desc">Indian spiced tofu scrambled, sautéed veggies, 2 slices of toast with salsa & hummus.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹400</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Savoury Breakfast Bowl</div><div class="mi-desc">Buttery quinoa, pesto marinated cottage cheese, olives, sautéed veggies & a creamy marinara sauce.</div></div><div class="mi-price">₹390</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Shakshuka</div><div class="mi-desc">Exotic veggies cooked in a creamy cheese sauce, served with 2 slices of toast with butter.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹350</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Eggs Your Way</div><div class="mi-desc">Plain / fried / scrambled / veggie / masala / spinach & mushroom. With 2 slice toast, butter, grilled tomato & hash brown.</div></div><div class="mi-price">₹340</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Sunshine Strawberry Smoothie Bowl</div><div class="mi-desc">Strawberry, banana & coconut milk smoothie topped with granola, sliced apple, pomegranate, almonds & chia seeds.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Tropical Smoothie Bowl</div><div class="mi-desc">Mango, pineapple, banana & yogurt smoothie topped with pineapple, granola & seeds.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Seasonal Fruits Granola Bowl</div><div class="mi-desc">Creamy honey yogurt topped with seasonal fruits, homemade granola & chia seeds.</div><div class="mi-tags"><span class="mtag tg">GF</span></div></div><div class="mi-price">₹320</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Paneer Bhurji</div><div class="mi-desc">Paneer (cottage cheese) scrambled with veggies & Indian spices, served with butter pav.</div></div><div class="mi-price">₹320</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Baked Veggies</div><div class="mi-desc">Seasonal veggies tossed with chickpeas in olive oil & herbs, baked to perfection, topped with toasted seeds.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹320</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Classic Pancakes / Waffles</div><div class="mi-desc">(a) Fresh fruits, honey & whipped cream (b) Blueberry sauce & whipped cream (c) Nutella & caramelised banana with vanilla ice cream.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹300–₹340</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Vegan Pancake</div><div class="mi-desc">Chickpea flour pancake with fresh vegetables & herbs, served with a side of hummus & tomato salsa.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹310</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Blueberry PB Parfait</div><div class="mi-desc">Blueberry flavoured yogurt, granola, seasonal fruits, peanut butter & honey.</div><div class="mi-tags"><span class="mtag tg">GF</span></div></div><div class="mi-price">₹310</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Oats</div><div class="mi-desc">Choice of milk — soy or coconut milk. (a) Freshly fruit cut, homemade granola & maple syrup (b) Dark chocolate, nuts & honey.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹290–₹310</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Freshly Cut Seasonal Fruit Salad</div><div class="mi-desc">Hand-cut seasonal fruits, topped with mix seeds, dry fruits & fresh mint.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹290</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Chia Pudding</div><div class="mi-desc">Creamed coconut milk, granola, fresh fruit cuts & nuts.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹280</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Eggs Kejriwal</div><div class="mi-desc">Classic dish prepared with tomato, onion, chilli, served on a toasted cheesy burger bun with salad.</div></div><div class="mi-price">₹300</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Cheesy Pav Bhaji</div><div class="mi-desc">A thick vegetable curry served with butter pav.</div></div><div class="mi-price">₹250</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Quinoa Upma</div><div class="mi-desc">Quinoa tempered in mustard seeds & curry leaves with veggies.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹240</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Pindi Chole With Kulche</div><div class="mi-desc">Local bread with spicy chickpea curry.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹220</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Poha</div><div class="mi-desc">Soft rice flakes tossed with mustard seeds, tomato, onion & spices, served with green chutney & lemon wedges.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹200</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Stuffed Paratha</div><div class="mi-desc">Whole wheat bread stuffed with potato or paneer, served with yogurt & pickle.</div></div><div class="mi-price">₹180</div></div>
+    </div>
+  </div>
+
+  <div id="mc-starters" class="menu-cat" data-cat="starters">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">🥗</span>Starters & Small Plates</div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">The Mediterranean Mezze</div><div class="mi-desc">Hummus, muhammara, salsa, olives, falafel, herb potatoes, salad & pita.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹500</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Peri-Peri Paneer Tikka</div><div class="mi-desc">Cottage cheese marinated in peri-peri spice mix, grilled to perfection.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹400</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Paneer Fingers</div><div class="mi-desc">Crispy fried cottage cheese served with spicy dipping sauce & steamed corn.</div></div><div class="mi-price">₹310</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Jalapeño Cheese Balls</div><div class="mi-desc">Spicy cheese balls served with salsa.</div></div><div class="mi-price">₹300</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Fried Gnocchi</div><div class="mi-desc">Golden potato & cheese gnocchi in creamy pesto sauce.</div></div><div class="mi-price">₹300</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Bruschetta (4 Ways)</div><div class="mi-desc">Tomato cheese / mix olives / pesto cheese / creamy mushroom. Four pieces per serve.</div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Loaded Nachos</div><div class="mi-desc">Refried beans, pico de gallo salsa, jalapeño, sour cream & cheese sauce.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Quesadilla</div><div class="mi-desc">Sautéed bean, corn, tomato, bell pepper & cheese quesadilla, served with sour cream & fresh tomato salsa.</div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Kung Pao Paneer / Mushroom</div><div class="mi-desc">Asian-style cottage cheese or mushroom tossed in sweet & spicy sauce with cashew nuts.</div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Mexican Tacos</div><div class="mi-desc">2 soft shell tortilla, marinated cottage cheese, refried beans, slaw & feta cheese, served with salsa, sour cream & nachos.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹330</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Spinach & Corn Crostini</div><div class="mi-desc">Baked bread topped with spinach, corn, cheese & herbs.</div></div><div class="mi-price">₹290</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Hara Bhara Kabab</div><div class="mi-desc">Deep-fried Indian spiced veggie patties, served with green chutney.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹290</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Hummus & Pita</div><div class="mi-desc">Drizzled with extra virgin olive oil, served with salad & pita.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹280</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Crispy Lotus Stem</div><div class="mi-desc">Thinly sliced crispy lotus stem, honey chilli sauce & sesame seeds.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹270</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Honey Chili Potato</div><div class="mi-desc">Crunchy potato tossed in sweet chili sauce.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹260</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Dragon Spring Roll</div><div class="mi-desc">Spring roll sheets stuffed with minced veggies, served with spicy dip.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹250</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Veggie Momos</div><div class="mi-desc">Steamed ₹240 / Fried ₹280. Served with spicy dipping sauce.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹240–₹280</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Garlic Bread (4 Pcs.)</div><div class="mi-desc">Plain ₹200 · Cheese ₹240 · Veggie & Chili ₹300.</div></div><div class="mi-price">₹200–₹300</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">French Fries</div><div class="mi-desc">Plain ₹210 · Peri-Peri ₹230 · Cheese Sauce ₹280.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹210–₹280</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">2 Slices of Sourdough Toasty</div><div class="mi-desc">(a) Butter & honey (b) PB, banana, honey (c) Tahini, banana, honey (d) PB, jam, granola (e) Nutella, banana (f) Smashed avocado, poached eggs & feta (g) Hummus, garlic mushroom, feta.</div></div><div class="mi-price">₹200–₹350</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Caprese Sandwich</div><div class="mi-desc">Tomatoes, tomato relish, mozzarella, basil pesto & oregano, served with fries & dip.</div></div><div class="mi-price">₹320</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Falafel Pita Wrap</div><div class="mi-desc">Crispy fried falafel, Israeli salad, pickles, tahini & garlic sauce, with hummus & fries.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹350</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">The American Burger</div><div class="mi-desc">Crunchy veggie patty with cheese, jalapeño, pickles, garlic mayo & fried egg, with fries.</div></div><div class="mi-price">₹350</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Broccoli & Almond Soup</div><div class="mi-desc">Healthy creamy soup of broccoli & almond, with garlic toast.</div></div><div class="mi-price">₹270</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Tomato & Basil</div><div class="mi-desc">Fresh tomato & basil soup with garlic croutons.</div></div><div class="mi-price">₹220</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Lemon Coriander</div><div class="mi-desc">Lemon clear soup scented with coriander.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹200</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Buddha Bliss Bowl</div><div class="mi-desc">Steamed vegetables, chickpeas, warm quinoa, greens, tahini. Choice of marinated paneer or tofu.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹370</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">The Greek Salad</div><div class="mi-desc">Exotic greens, feta, olives, cucumber, tomatoes, bell pepper & balsamic vinaigrette.</div><div class="mi-tags"><span class="mtag tg">GF</span></div></div><div class="mi-price">₹310</div></div>
+    </div>
+  </div>
+
+  <div id="mc-mains" class="menu-cat" data-cat="mains">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">🍽️</span>Large Plates & Main Course</div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">Paneer Shaslik Sizzler</div><div class="mi-desc">Cottage cheese, butter rice, BBQ sauce, grilled tomato & vegetables with fries.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹450</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Chinese Stone Pot Meal</div><div class="mi-desc">Sizzling hot steamed rice / pan-fried noodle / flat rice noodle with assorted veggies & mushroom in hot Chinese sauce.</div></div><div class="mi-price">₹430</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Paneer Steak</div><div class="mi-desc">Pesto marinated cottage cheese with ratatouille veggies, mashed potatoes & BBQ sauce.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹410</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Mexican Bowl</div><div class="mi-desc">Mexican spiced kidney beans, onion rice, sautéed veggies, salsa, sour cream & greens topped with nachos.</div><div class="mi-tags"><span class="mtag tp">Popular</span><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹400</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Khow Suey</div><div class="mi-desc">Burmese-style noodle soup with coconut milk base, served with condiments.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹400</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Thai Green Curry</div><div class="mi-desc">Thai flavoured curry with coconut milk, served with steamed rice.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹380</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Desi Soul Bowl</div><div class="mi-desc">Paneer makhani with jeera rice, green peas chops, plain paratha & salad.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹370</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Subzi Biryani</div><div class="mi-desc">Basmati rice biryani made in desi ghee with marinated vegetables, paneer & spices, served with raita.</div><div class="mi-tags"><span class="mtag tg">GF</span></div></div><div class="mi-price">₹370</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Pad Thai Noodle</div><div class="mi-desc">Classic Thai stir-fried noodles.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹300</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Hakka Noodle</div><div class="mi-desc">Classic Hakka-style stir fried noodles with vegetables.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹250</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Burnt Garlic Fried Rice</div><div class="mi-desc">Aromatic fried rice with garlic & veggies.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹250</div></div>
+    </div>
+  </div>
+
+  <div id="mc-pizza" class="menu-cat" data-cat="pizza">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">🍕</span>Hand-Rolled Thin Crust Pizza <small>(9" Pizza)</small></div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">Verde</div><div class="mi-desc">Basil pesto, black olives, onion, capsicum, mozzarella, extra virgin olive oil & oregano.</div><div class="mi-tags"><span class="mtag tp">Popular</span><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹500</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">The Mexican</div><div class="mi-desc">Spicy tomato sauce, bell pepper, kidney beans, corn, jalapeños, mushroom, salsa, mozzarella.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹480</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Peri-Peri Paneer</div><div class="mi-desc">Spicy paneer, onion, bell pepper, mozzarella & oregano.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹480</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Farm Fresh</div><div class="mi-desc">Mushroom, baby corn, assorted bell pepper, onion, olives, jalapeños, mozzarella.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹460</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Funghi</div><div class="mi-desc">Tomato sauce, mushroom, olives, mozzarella & oregano.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹450</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Mushroom, Spinach & Paneer Calzone</div><div class="mi-desc">Baked folded pizza stuffed with tomato sauce, mozzarella, mushrooms, jalapeño, spinach & cottage cheese.</div></div><div class="mi-price">₹450</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Margherita</div><div class="mi-desc">Fresh tomato sauce, mozzarella, extra virgin olive oil & oregano.</div><div class="mi-tags"><span class="mtag tp">Popular</span><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹400</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Marinara</div><div class="mi-desc">Tomato sauce, garlic & cashew cheese. Simple, vegan & delicious.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹400</div></div>
+    </div>
+  </div>
+
+  <div id="mc-pasta" class="menu-cat" data-cat="pasta">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">🍝</span>Pasta, Lasagna & Cannelloni</div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">Cannelloni</div><div class="mi-desc">Tube pasta, cottage cheese, feta, spinach, white sauce, mozzarella & parmesan.</div></div><div class="mi-price">₹460</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Lasagna</div><div class="mi-desc">Lasagna sheets, exotic vegetables, white sauce, tomato sauce, mozzarella & parmesan.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹450</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Pasta Mexicana</div><div class="mi-desc">Penne / spaghetti in Mexican spiced creamy tomato sauce with kidney beans, corn, olives, jalapeños & nachos.</div></div><div class="mi-price">₹400</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Pesto Pasta</div><div class="mi-desc">Penne / spaghetti with mushrooms, bell pepper, olives, parmesan in pesto sauce.</div><div class="mi-tags"><span class="mtag tp">Popular</span><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹390</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Mushroom Alfredo</div><div class="mi-desc">Penne / spaghetti in classic creamy cheese sauce with mushrooms, parmesan.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹360</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Arrabbiata</div><div class="mi-desc">Penne / spaghetti in spicy Italian tomato sauce with garlic, parmesan.</div><div class="mi-tags"><span class="mtag tv">Vegan opt</span></div></div><div class="mi-price">₹350</div></div>
+    </div>
+  </div>
+
+  <div id="mc-drinks" class="menu-cat" data-cat="drinks">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">☕</span>Coffee, Tea & Refreshers</div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">Espresso</div><div class="mi-desc">Single / Double.</div></div><div class="mi-price">₹100 / ₹120</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Cappuccino</div></div><div class="mi-price">₹180</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Café Latte</div><div class="mi-desc">Plain ₹165 · Hazelnut / Caramel / Vanilla ₹195</div></div><div class="mi-price">₹165–₹195</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Vietnamese Iced Coffee</div><div class="mi-desc">Espresso with sweetened condensed milk over ice.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹220</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Indian Chai</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹140</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Mix Berry Smoothie</div><div class="mi-desc">Frozen berry, banana, yogurt, honey & chia.</div></div><div class="mi-price">₹280</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Pina-Colada Smoothie</div><div class="mi-desc">Pineapple, banana, coconut milk & coconut.</div><div class="mi-tags"><span class="mtag tv">Vegan</span></div></div><div class="mi-price">₹250</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Detox Juice</div><div class="mi-desc">Pineapple, cucumber, apple, ginger & lime.</div><div class="mi-tags"><span class="mtag tv">Vegan</span><span class="mtag tg">GF</span></div></div><div class="mi-price">₹250</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Café Frappe (Cold Coffee)</div></div><div class="mi-price">₹200</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Lotus Biscoff Shake</div></div><div class="mi-price">₹260</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Strawberry & Rose Bubble Tea</div><div class="mi-desc">With milk.</div></div><div class="mi-price">₹190</div></div>
+    </div>
+  </div>
+
+  <div id="mc-desserts" class="menu-cat" data-cat="desserts">
+    <div class="menu-cat-title"><span class="menu-cat-emoji">🍰</span>Sweet Endings</div>
+    <div class="menu-list">
+      <div class="mi"><div class="mi-info"><div class="mi-name">Waffle</div><div class="mi-desc">With vanilla ice cream, chocolate & caramel sauce.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹320</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Crepe</div><div class="mi-desc">Nutella, berry compote, vanilla ice cream & maple syrup.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹310</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Gooey Chocolate Cake</div><div class="mi-desc">With vanilla ice cream.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹290</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Hot Brownie</div><div class="mi-desc">With chocolate sauce & vanilla ice cream.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">₹270</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Spanish Churros</div><div class="mi-desc">With hot chocolate sauce.</div></div><div class="mi-price">₹250</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Tiramisu</div><div class="mi-desc">Coffee flavoured Italian dessert.</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">Ask server</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Blueberry Cheesecake</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">Ask server</div></div>
+      <div class="mi"><div class="mi-info"><div class="mi-name">Banoffee Jar</div><div class="mi-tags"><span class="mtag tp">Popular</span></div></div><div class="mi-price">Ask server</div></div>
+    </div>
+  </div>
+  
+  <div class="footer-note">All prices in INR · GST extra 5% · @ganga_view_cafe</div>
+</main>
+
+<footer>
+  <div class="footer-top">
+    <div><span class="f-logo">Ganga<span>View</span> Cafe</span><p class="f-tagline">A whitewashed riverside sanctuary in the sacred city of Rishikesh — where the Ganges flows and every meal feels like a blessing.</p></div>
+    <div><div class="f-col-h">Navigate</div><ul class="f-links"><li><a href="../index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><div class="f-col-h">Popular</div><ul class="f-links"><li><a href="menu.html">Brick-Oven Pizza</a></li><li><a href="menu.html">Fettuccine Alfredo</a></li><li><a href="menu.html">Kombucha</a></li><li><a href="menu.html">Vegan Burger</a></li><li><a href="menu.html">Carrot Cake</a></li></ul></div>
+    <div><div class="f-col-h">Visit</div><div class="f-info">Near 13 Stories Temple<br>Laxman Jhula, Rishikesh<br>Uttarakhand 249302<br><br>Open Daily<br>10:00 AM – 10:00 PM<br><br>+91 92979 72929</div></div>
+  </div>
+  <div class="footer-bottom">
+    <span class="f-copy">© 2026 Ganga View Cafe, Rishikesh.</span>
+    <div class="f-social">
+      <a class="soc" href="https://instagram.com/ganga_view_cafe" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+      <a class="soc" href="https://www.facebook.com/Gangaviewcaferishikesh" target="_blank" rel="noopener" aria-label="Facebook">fb</a>
+      <a class="soc" href="https://wa.me/919297972929" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lb" id="lbx" onclick="closeLb()"><button class="lb-close" onclick="closeLb()" aria-label="Close">×</button><img id="lbImg" src="" alt=""></div>
+
+<a class="wa" href="https://wa.me/919297972929?text=Hi%2C+I+found+Ganga+View+Cafe+and+would+like+to+enquire." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="../scripts/script.js"></script>
+</body>
+</html>
