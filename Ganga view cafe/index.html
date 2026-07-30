@@ -37,6 +37,69 @@
   </div>
 </div>
 
+<!-- ═══════════════════════════════════════════
+     CLOSED NOTICE POPUP
+════════════════════════════════════════════ -->
+<div class="notice-overlay" id="noticeOverlay" role="dialog" aria-modal="true" aria-labelledby="noticeTitle">
+  <div class="notice-board" id="noticeBoard">
+
+    <!-- Carved border frame -->
+    <div class="notice-frame">
+
+      <span class="nc-dot nc-dot--tl" aria-hidden="true"></span>
+      <span class="nc-dot nc-dot--tr" aria-hidden="true"></span>
+      <span class="nc-dot nc-dot--bl" aria-hidden="true"></span>
+      <span class="nc-dot nc-dot--br" aria-hidden="true"></span>
+
+      <!-- LEFT PANEL -->
+      <div class="notice-left">
+        <div class="notice-closed-label">CLOSED</div>
+        <div class="notice-closed-label">NOTICE</div>
+        <div class="notice-leaf-divider">
+          <svg viewBox="0 0 120 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <line x1="0" y1="12" x2="38" y2="12" stroke="#c9a96e" stroke-width="0.8" opacity="0.7"/>
+            <path d="M52 12 C52 6, 58 4, 60 12 C62 4, 68 6, 68 12 C68 18, 62 20, 60 12 C58 20, 52 18, 52 12Z" fill="#c9a96e" opacity="0.85"/>
+            <circle cx="48" cy="12" r="1.5" fill="#c9a96e" opacity="0.6"/>
+            <circle cx="72" cy="12" r="1.5" fill="#c9a96e" opacity="0.6"/>
+            <line x1="82" y1="12" x2="120" y2="12" stroke="#c9a96e" stroke-width="0.8" opacity="0.7"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Vertical Divider -->
+      <div class="notice-divider-v" aria-hidden="true"></div>
+
+      <!-- RIGHT PANEL -->
+      <div class="notice-right">
+        <div class="notice-dates" id="noticeTitle">28 July – 31 August</div>
+        <div class="notice-reason">Due to Kanwar Yatra</div>
+
+        <!-- Dotted separator -->
+        <div class="notice-dots" aria-hidden="true">
+          <svg viewBox="0 0 200 10" xmlns="http://www.w3.org/2000/svg">
+            <line x1="0" y1="5" x2="200" y2="5"
+              stroke="#c9a96e" stroke-width="1"
+              stroke-dasharray="3,6" opacity="0.55"/>
+            <circle cx="100" cy="5" r="2.5" fill="#c9a96e" opacity="0.7"/>
+          </svg>
+        </div>
+
+        <div class="notice-reopening-label">Reopening</div>
+
+        <!-- Badge -->
+        <div class="notice-badge" aria-label="Reopening date: 1 September">
+          <div class="notice-badge-inner">1 September</div>
+        </div>
+      </div>
+      
+    </div><!-- /.notice-frame -->
+    
+  </div><!-- /.notice-board -->
+  <div class="n-exit-hint" id="nExitHint">
+  tap anywhere to dismiss
+  </div>
+</div><!-- /.notice-overlay -->
+
 <nav id="nav">
   <a class="logo" href="index.html">
     <span class="logo-dot"></span>Ganga View Cafe

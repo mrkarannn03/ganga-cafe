@@ -16,6 +16,42 @@ setTimeout(() => {
   }
 }, 5000);
 
+/* ═══════════════════════════════════════════
+   CLOSED NOTICE POPUP 
+════════════════════════════════════════════ */
+(function () {
+  const overlay = document.getElementById('noticeOverlay');
+  const board   = document.getElementById('noticeBoard');
+
+  function openNotice() {
+    overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    document.body.style.paddingRight = (window.innerWidth - document.documentElement.clientWidth) + 'px';
+  }
+
+  function closeNotice() {
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+    document.body.style.paddingRight = '';
+  }
+
+
+  // Close on overlay backdrop click (not board)
+  overlay.addEventListener('click', function (e) {
+    if (!board.contains(e.target)) closeNotice();
+  });
+
+  // Close on Escape key
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && overlay.classList.contains('active')) closeNotice();
+  });
+
+  // Auto-open on page load
+  window.addEventListener('load', function () {
+    setTimeout(openNotice, 400);
+  });
+})();
+
 // NAV SCROLL
 window.addEventListener('scroll', () => {
   const nav = document.getElementById('nav');
